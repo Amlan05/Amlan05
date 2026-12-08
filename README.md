@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-I enjoy building backend systems that process data in real time. I'm interested in how microservices communicate, how distributed systems handle partial failures, and where generative AI fits into applications people can use.
+I enjoy building backend systems that process data in real time. I'm curious about how services stay responsive when traffic spikes, how they recover when a dependency fails, and how AI can help people work with their data.
 
 ## 🧰 My toolkit
 
@@ -31,10 +31,10 @@ I enjoy building backend systems that process data in real time. I'm interested 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
 </p>
 
-`Apache Kafka` · `Netty` · `Protocol Buffers` · `TCP` · `SQL`
+📨 **Apache Kafka** · ⚡ **Netty** · 📦 **Protocol Buffers** · 🔌 **TCP** · 🗃️ **SQL**
 
 ## 🌱 Currently exploring
 
 - 🧩 **Microservices & distributed systems** · Event-driven communication, retries, and how services recover from failures.
-- 🤖 **Generative AI, RAG & agentic AI** · Grounding model responses in retrieved documents and exploring how agents use tools to complete tasks.
+- 🤖 **Generative AI, RAG & agentic AI** · Using retrieved documents to ground model responses and exploring how agents use tools to complete tasks.
 - ☕ **Java & Spring Boot** · Java concurrency, Spring Data JPA transactions, and data structures and algorithms in Java.
